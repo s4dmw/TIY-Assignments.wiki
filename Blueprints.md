@@ -5,7 +5,7 @@
   * How do you interact with them? - by hovering over them or clicking them
   * What visual effects are produced by interacting? there movement with the arrows and the accordion drops down when clicked.
 * How does it do it?
-  * What existing HTML elements are changed?
+  * What existing HTML elements are changed? 
   * What new HTML elements are created?
   * What CSS styles are used to produce the effect?
 
